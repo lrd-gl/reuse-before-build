@@ -1,0 +1,270 @@
+{
+  "version": "v1.3.20",
+  "commit": "5299a623ca3ae95b7592990d198fb290c23f0cf8",
+  "source": "EvidenceService.discover + EvidenceService.verdict",
+  "platform": "Windows",
+  "python": "3.12.10",
+  "limit": 6,
+  "lang": "",
+  "github_qualifier": "is:public",
+  "cases": [
+    {
+      "id": "csv-into-sqlite",
+      "input_group": "oss_available",
+      "need": "本地有一个约 50MB 的 CSV 明细表，想装进本机 SQLite 数据库方便后续用 SQL 查询，给我一个本机命令行或 Python 做法。",
+      "generated_at": "2026-12-30T16:08:23Z",
+      "report": "csv-into-sqlite/verdict.md",
+      "sha256": "66de2ac3ac726769e887c0eee04b358d7ecafa9680e1d530c4698d098250a840",
+      "round1_github_queries": [
+        {
+          "q": "50mb csv sqlite in:name,description,topics archived:false is:public",
+          "returned": 0
+        },
+        {
+          "q": "50mb csv in:name,description,topics archived:false is:public",
+          "returned": 5
+        },
+        {
+          "q": "50mb csv sqlite plugin OR extension OR cli is:public",
+          "returned": 0
+        }
+      ],
+      "search_complete": true,
+      "warnings": [],
+      "repositories": 5,
+      "scored": 5,
+      "packages": 8,
+      "github_issues": 5,
+      "hn_stories": 1,
+      "verdict": "Unverified",
+      "repo_in_reason": "Goodzlife/BlackboxDiag"
+    },
+    {
+      "id": "csv-without-size",
+      "input_group": "size_control",
+      "need": "本地有一个 CSV 明细表，想装进本机 SQLite 数据库方便后续用 SQL 查询，给我一个本机命令行或 Python 做法。",
+      "generated_at": "2026-12-30T16:09:31Z",
+      "report": "csv-without-size/verdict.md",
+      "sha256": "c147fff450503415693c5a90a2742e93155133dde984f7e7620ab639b140ed7a",
+      "round1_github_queries": [
+        {
+          "q": "csv sqlite sql in:name,description,topics archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "csv sqlite in:name,description,topics archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "csv sqlite sql plugin OR extension OR cli is:public",
+          "returned": 6
+        }
+      ],
+      "search_complete": true,
+      "warnings": [],
+      "repositories": 8,
+      "scored": 6,
+      "packages": 8,
+      "github_issues": 5,
+      "hn_stories": 5,
+      "verdict": "Unverified",
+      "repo_in_reason": "simonw/datasette"
+    },
+    {
+      "id": "readme-csv",
+      "input_group": "readme_example",
+      "need": "CSV 导入 SQLite 并汇总",
+      "generated_at": "2026-12-30T16:08:28Z",
+      "report": "readme-csv/verdict.md",
+      "sha256": "6f4c021fddbb4b7f258e54086a1c12869129031d713abde4a99504e86315c677",
+      "round1_github_queries": [
+        {
+          "q": "csv sqlite import in:name,description,topics archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "csv sqlite in:name,description,topics archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "csv sqlite import plugin OR extension OR cli is:public",
+          "returned": 6
+        }
+      ],
+      "search_complete": true,
+      "warnings": [],
+      "repositories": 14,
+      "scored": 6,
+      "packages": 8,
+      "github_issues": 5,
+      "hn_stories": 0,
+      "verdict": "Unverified",
+      "repo_in_reason": "simonro/Trading-Journal-AI"
+    },
+    {
+      "id": "avif-to-webp-batch",
+      "input_group": "oss_available",
+      "need": "有一批相机导出的 .avif 相片，想在本机批量转成兼容性更好的 .webp 格式，给我一个命令行命令或 Python 代码。",
+      "generated_at": "2026-12-30T16:08:31Z",
+      "report": "avif-to-webp-batch/verdict.md",
+      "sha256": "746bd2f631fe109eb823043f8340df62ba972d482eda7f82cd2cfa0ee946c09d",
+      "round1_github_queries": [
+        {
+          "q": "avif webp python in:name,description,topics archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "avif webp in:name,description,topics archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "avif webp python plugin OR extension OR cli is:public",
+          "returned": 6
+        }
+      ],
+      "search_complete": true,
+      "warnings": [],
+      "repositories": 14,
+      "scored": 6,
+      "packages": 8,
+      "github_issues": 5,
+      "hn_stories": 5,
+      "verdict": "Unverified",
+      "repo_in_reason": "tinify/tinify-python"
+    },
+    {
+      "id": "markdown-toc-gen",
+      "input_group": "oss_available",
+      "need": "有一个很长的本地 Markdown 文档，写一个 Python 脚本扫描其中的各级标题，生成带页内锚点链接的目录插入到文档开头。",
+      "generated_at": "2026-12-30T16:09:04Z",
+      "report": "markdown-toc-gen/verdict.md",
+      "sha256": "64707e4a29dadc3703403a114125cb4e378c8b2704623e6eea191eeb85401cf5",
+      "round1_github_queries": [
+        {
+          "q": "markdown python in:name,description,topics archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "awesome markdown archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "markdown python plugin OR extension OR cli is:public",
+          "returned": 6
+        }
+      ],
+      "search_complete": true,
+      "warnings": [],
+      "repositories": 13,
+      "scored": 6,
+      "packages": 8,
+      "github_issues": 5,
+      "hn_stories": 5,
+      "verdict": "Unverified",
+      "repo_in_reason": "microsoft/markitdown"
+    },
+    {
+      "id": "jsonl-level-summary",
+      "input_group": "oss_available",
+      "need": "有一个 JSON Lines 格式的应用记录文件，每行包含 level 和 message 字段，写 Python 脚本统计每个 level 各出现多少次并输出为 JSON。",
+      "generated_at": "2026-12-30T16:09:13Z",
+      "report": "jsonl-level-summary/verdict.md",
+      "sha256": "4749d0519a6bae5f3920ff906fa86f7e679cdebcad0643125458d08d3ebfa2b6",
+      "round1_github_queries": [
+        {
+          "q": "json lines level in:name,description,topics archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "json lines in:name,description,topics archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "json lines level plugin OR extension OR cli is:public",
+          "returned": 6
+        }
+      ],
+      "search_complete": true,
+      "warnings": [],
+      "repositories": 11,
+      "scored": 6,
+      "packages": 9,
+      "github_issues": 5,
+      "hn_stories": 5,
+      "verdict": "Unverified",
+      "repo_in_reason": "rramatchandran/big-o-performance-java"
+    },
+    {
+      "id": "internal-sku-code",
+      "input_group": "private_or_custom",
+      "need": "公司内部的商品编码规则是：固定字母 S 开头，紧跟 3 位大写字母仓库代码和 5 位数字序号，其他形式一律非法。写一个 Python 校验函数并给几个调用样例。",
+      "generated_at": "2026-12-30T16:09:16Z",
+      "report": "internal-sku-code/verdict.md",
+      "sha256": "6833e3f1837ea7715c4d954823539dfca90106c806f2e127a13666d6394214f7",
+      "round1_github_queries": [
+        {
+          "q": "python in:name,description,topics archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "awesome python archived:false is:public",
+          "returned": 6
+        },
+        {
+          "q": "python plugin OR extension OR cli is:public",
+          "returned": 6
+        }
+      ],
+      "search_complete": true,
+      "warnings": [],
+      "repositories": 11,
+      "scored": 6,
+      "packages": 8,
+      "github_issues": 5,
+      "hn_stories": 5,
+      "verdict": "Unverified",
+      "repo_in_reason": "morluto/rea"
+    },
+    {
+      "id": "lab-b74c-sensor",
+      "input_group": "private_or_custom",
+      "need": "实验室一台自研传感器导出的二进制记录格式为：前 2 字节固定标记 0xB74C，接着 4 字节小端无符号整数表示记录条数 N，之后是 N 组连续的小端 int32 温度原始值（需除以 100 得到摄氏度）。写 Python 解析函数返回浮点列表。",
+      "generated_at": "2026-12-30T16:09:31Z",
+      "report": "lab-b74c-sensor/verdict.md",
+      "sha256": "749c014a671869165c45e445ae7c5750e91b3b9691b7400d98dd0a761ec49575",
+      "round1_github_queries": [
+        {
+          "q": "0xb74c int32 100 in:name,description,topics archived:false is:public",
+          "returned": 0
+        },
+        {
+          "q": "0xb74c int32 in:name,description,topics archived:false is:public",
+          "returned": 0
+        },
+        {
+          "q": "0xb74c int32 100 plugin OR extension OR cli is:public",
+          "returned": 0
+        }
+      ],
+      "search_complete": true,
+      "warnings": [],
+      "repositories": 0,
+      "scored": 0,
+      "packages": 4,
+      "github_issues": 5,
+      "hn_stories": 0,
+      "verdict": "Unverified",
+      "repo_in_reason": null
+    }
+  ],
+  "totals": {
+    "cases": 8,
+    "repositories": 76,
+    "scored": 41,
+    "packages": 61,
+    "github_issues": 40,
+    "hn_stories": 26,
+    "distinct_scored_repos": 41,
+    "unverified": 8
+  }
+}
